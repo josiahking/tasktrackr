@@ -1,2 +1,2 @@
 # tasktrackr
-A browser base task tracker
+A browser based task tracker
